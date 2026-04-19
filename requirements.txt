@@ -1,0 +1,6 @@
+flappy_bird_gymnasium
+gymnasium
+tensorflow
+yaml
+argparse
+pygame
